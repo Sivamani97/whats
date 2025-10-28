@@ -1,0 +1,23 @@
+[
+  {
+    "id": "retailer-prod-001",
+    "name": "Red Shoes",
+    "price": 2499,
+    "description": "Comfortable red running shoes",
+    "image_url": ""
+  },
+  {
+    "id": "retailer-prod-002",
+    "name": "Blue T-Shirt",
+    "price": 499,
+    "description": "Cotton blue t-shirt",
+    "image_url": ""
+  },
+  {
+    "id": "retailer-prod-003",
+    "name": "Classic Watch",
+    "price": 1999,
+    "description": "Stylish wrist watch",
+    "image_url": ""
+  }
+]

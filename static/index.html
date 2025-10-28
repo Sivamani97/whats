@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WhatsApp Chatbot - Admin</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>WhatsApp Chatbot - Products</h1>
+    <form id="addForm">
+      <input id="name" placeholder="Product name" required />
+      <input id="price" placeholder="Price" type="number" required />
+      <input id="desc" placeholder="Description" />
+      <input id="image" placeholder="Image URL (optional)" />
+      <button type="submit">Add Product</button>
+    </form>
+
+    <h2>Products</h2>
+    <ul id="productList"></ul>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
